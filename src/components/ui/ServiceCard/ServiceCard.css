@@ -1,4 +1,4 @@
-/* CARD */
+/* CARD
 .service-card {
   display: flex;
   justify-content: space-between;
@@ -17,9 +17,9 @@
   transform: translateY(-4px);
 }
 
-/* IMAGE (LEFT) */
+
 .service-image {
-  flex-shrink: 0; /* biar tidak mengecil */
+  flex-shrink: 0; 
 }
 
 .service-image img {
@@ -28,11 +28,11 @@
   object-fit: contain;
   flex-shrink: 0;
 
-  /* optional glow */
+  
   filter: drop-shadow(0 0 8px rgba(157, 78, 221, 0.5));
 }
 
-/* TEXT (RIGHT) */
+
 .service-card h4 {
   font-size: 16px;
   margin-bottom: 4px;
@@ -46,4 +46,69 @@
 
 .service-content{
   text-align: right;
+} */
+ /* =========================
+   CARD
+========================= */
+/* =========================
+   SERVICE CARD
+========================= */
+/* ROOT CARD */
+.service-card {
+  width: 100% !important;
+  border-radius: 22px !important;
+  overflow: hidden;
+}
+.service-card:hover > div {
+  transform: translateY(-4px);
+}
+
+/* INTERNAL WRAPPER DARI GLASSCARD */
+.service-card > div {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+
+  width: 100%;
+  height: 100%;
+
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* IMAGE */
+.service-image {
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-image img {
+  width: 48px;
+  
+
+  object-fit: contain;
+}
+
+/* CONTENT */
+.service-content {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  text-align: right;
+}
+
+.service-content h4 {
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.service-content p {
+  margin: 0;
+  line-height: 1.6;
 }

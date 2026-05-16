@@ -48,12 +48,12 @@ export default function About() {
             <h2 className="about-title">WHAT IS AMMERTAV?</h2>
 
             <p className="about-desc">
-             AMMERTAV is a software house focused on building innovative, scalable, and future-ready digital solutions. 
+             AMMERTAV is a software house focused on building innovative, scalable, and future-ready digital solutions. 
              We help businesses grow through modern web and mobile applications.
             </p>
 
             <p className="about-highlight">
-              WE’VE SUCCESSFULLY DELIVERED 250+ PROJECTS.
+              WE'VE SUCCESSFULLY DELIVERED 250+ PROJECTS.
             </p>
 
             <p className="about-desc">
@@ -99,4 +99,3 @@ export default function About() {
     </section>
   );
 }
-

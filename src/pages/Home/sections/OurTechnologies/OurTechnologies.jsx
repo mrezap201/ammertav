@@ -6,6 +6,7 @@ import mysql from "../../../../assets/mysql.png";
 import docker from "../../../../assets/docker.png"
 import quoteBG from "../../../../assets/quotesBG.png"
 import codeLogo from "../../../../assets/logotech.png"
+import { GlassCard } from "react-glass-ui";
 
 const technologies = [
     {
@@ -37,18 +38,24 @@ export default function OurTechnologies() {
                 className="quote-wrapper"
                 style={{ backgroundImage: `url(${quoteBG})` }}
             >
-                <div className="quote-wp">
-                    <h2>"The best way to predict the future is to invent it."</h2>
+                <GlassCard
+                    className="quote-wp"
+                    shadow={true}
+                >
+                    <h2>
+                        "The best way to predict the future is to invent it."
+                    </h2>
 
                     <div className="quote-meta">
                         <div className="quote-line"></div>
-                        <span className="quote-author">Alan Kay</span>
+
+                        <span className="quote-author">
+                            Alan Kay
+                        </span>
+
                         <div className="quote-line"></div>
                     </div>
-                </div>
-
-
-
+                </GlassCard>
             </div>
 
             <div className="technology-content">
@@ -67,12 +74,15 @@ export default function OurTechnologies() {
 
                     <div className="tech-grid">
                         {technologies.map((tech, index) => (
-                            <div className="tech-card" key={index}>
-                                <div className="tech-icon">
-                                    <img src={tech.icon} alt={tech.name} />
+                            <GlassCard className="tech-card" key={index}>
+                                <div className="tech-card-content">
+                                    <div className="tech-icon">
+                                        <img src={tech.icon} alt={tech.name} />
+                                    </div>
+
+                                    <span>{tech.name}</span>
                                 </div>
-                                <span>{tech.name}</span>
-                            </div>
+                            </GlassCard>
                         ))}
                     </div>
                 </div>

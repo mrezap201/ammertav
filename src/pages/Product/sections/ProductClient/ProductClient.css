@@ -20,13 +20,10 @@
 
 .psclient-showcase-section {
   width: 100%;
-  min-height: 100vh;
+  min-height: 50vh;
   position: relative;
   overflow: hidden;
-
-  padding-block: var(--section-spacing);
   background-color: #040414;
-  background-image: url("../../../../assets/ourclientBG.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;

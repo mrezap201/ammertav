@@ -12,6 +12,7 @@ import logo3 from "../../../../assets/logoOS3.png";
 import logo4 from "../../../../assets/logoOS4.png";
 import logo5 from "../../../../assets/logoOS5.png";
 import logo6 from "../../../../assets/logoOS6.png";
+import { GlassButton } from "react-glass-ui";
 
 const steps = [
   {
@@ -122,24 +123,27 @@ export default function OurServices() {
 
               <h3>From Ideas to Digital Solutions</h3>
 
-              <p className="service-text">
+              <p className="ourservice-text">
                 Transform your business with innovative technology! We deliver
                 digital solutions that accelerate growth, enhance productivity,
                 and ensure a competitive edge.
               </p>
 
-              <div className="service-grid">
+              <div className="ourservice-grid">
                 {services.map((service, index) => (
-                  <button key={index} className="service-btn">
-                    <div className="service-left">
-                      <img src={service.icon} alt={service.label} />
-                    </div>
+                  <GlassButton key={index} className="ourservice-btn">
+                    <div className="ourservice-content">
+                      <div className="ourservice-left">
+                        <img src={service.icon} alt={service.label} />
+                      </div>
 
-                    <div className="service-right">{service.label}</div>
-                  </button>
+                      <div className="ourservice-right">
+                        {service.label}
+                      </div>
+                    </div>
+                  </GlassButton>
                 ))}
               </div>
-
               <button className="read-more-btn">READ MORE</button>
             </div>
           </div>

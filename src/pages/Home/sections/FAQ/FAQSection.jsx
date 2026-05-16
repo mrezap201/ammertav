@@ -2,6 +2,9 @@ import "./FAQSection.css";
 import { useState } from "react";
 import faqimage from "../../../../assets/Faqimage.png"
 import Footer from "../../../../components/common/Footer/Footer";
+import {
+  GlassCard,
+} from "react-glass-ui";
 
 const faqData = [
   {
@@ -68,31 +71,31 @@ export default function FAQSection() {
           <div className="faq-left">
             <div className="faq-list">
               {faqData.map((item, index) => (
-                <div
-                  className={`faq-item ${
-                    activeIndex === index ? "active" : ""
-                  }`}
+                <GlassCard
                   key={index}
-                >
-                  <button
-                    className="faq-question"
-                    onClick={() => toggleFAQ(index)}
-                  >
-                    <span>{item.question}</span>
-
-                    <span className="faq-icon">
-                      {activeIndex === index ? "−" : "⌄"}
-                    </span>
-                  </button>
-
-                  <div
-                    className={`faq-answer-wrapper ${
-                      activeIndex === index ? "show" : ""
+                  className={`faq-glass-card ${activeIndex === index ? "active" : ""
                     }`}
-                  >
-                    <p className="faq-answer">{item.answer}</p>
+                >
+                  <div className="faq-item">
+                    <button
+                      className="faq-question"
+                      onClick={() => toggleFAQ(index)}
+                    >
+                      <span>{item.question}</span>
+
+                      <span className="faq-icon">
+                        {activeIndex === index ? "−" : "⌄"}
+                      </span>
+                    </button>
+
+                    <div
+                      className={`faq-answer-wrapper ${activeIndex === index ? "show" : ""
+                        }`}
+                    >
+                      <p className="faq-answer">{item.answer}</p>
+                    </div>
                   </div>
-                </div>
+                </GlassCard>
               ))}
             </div>
           </div>
