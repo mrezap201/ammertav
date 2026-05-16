@@ -24,7 +24,7 @@
   inset: 0;
   background: url("../../../../assets/ammertavBG.png")
     no-repeat center center / cover;
-  transform: rotate(270deg) scale(1);
+  transform: rotate(270deg) scale(1.1);
   z-index: 1;
 }
 
@@ -253,24 +253,41 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
+  width: 100%;
 }
 
-.contactfaqsec-item {
-  border-radius: 20px;
-  overflow: hidden;
-  background: rgba(255,255,255,0.04);
-  border: 1px solid rgba(255,255,255,0.08);
-  transition: 0.3s ease;
-  backdrop-filter: blur(10px);
+.contactfaqsec-glass-faq {
+  display: block !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  padding: 0 !important;
+  border-radius: 20px !important;
+  overflow: hidden !important;
+  transition: transform 0.3s ease, border-color 0.3s ease !important;
 }
 
-.contactfaqsec-item:hover {
+/* target semua wrapper internal react-glass-ui */
+.contactfaqsec-glass-faq > * {
+  width: 100% !important;
+  max-width: 100% !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  
+  backdrop-filter: blur(10px) !important;
+  transition: border-color 0.3s ease, transform 0.3s ease !important;
+}
+.contactfaqsec-glass-faq:hover {
   transform: translateY(-2px);
-
 }
 
-.contactfaqsec-item.active {
-  border-color: rgba(157, 78, 221, 0.55);
+/* ubah visual card internal saat parent di-hover */
+.contactfaqsec-glass-faq:hover > * {
+  border-color: rgba(255, 0, 255, 0.35) !important;
+}
+
+.contactfaqsec-glass-faq.active > * {
+  border-color: rgba(157, 78, 221, 0.55) !important;
 }
 
 .contactfaqsec-question {
@@ -291,6 +308,7 @@
 .contactfaqsec-icon {
   font-size: 1.4rem;
   flex-shrink: 0;
+  transition: transform 0.3s ease;
 }
 
 .contactfaqsec-answer-wrapper {
@@ -306,7 +324,7 @@
 .contactfaqsec-answer {
   padding-inline: 22px;
   padding-bottom: 22px;
-  color: rgba(255,255,255,0.72);
+  color: rgba(255, 255, 255, 0.72);
   line-height: 1.8;
 }
 

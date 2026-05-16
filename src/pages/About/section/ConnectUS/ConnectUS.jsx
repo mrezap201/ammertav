@@ -141,9 +141,9 @@ export default function ConnectUS() {
                         <div className="contactfaqsec-left">
                             <div className="contactfaqsec-list">
                                 {faqData.map((item, index) => (
-                                    <div
+                                    <GlassCard
                                         key={index}
-                                        className={`contactfaqsec-item ${activeIndex === index ? "active" : ""
+                                        className={`contactfaqsec-glass-faq ${activeIndex === index ? "active" : ""
                                             }`}
                                     >
                                         <button
@@ -160,11 +160,9 @@ export default function ConnectUS() {
                                             className={`contactfaqsec-answer-wrapper ${activeIndex === index ? "show" : ""
                                                 }`}
                                         >
-                                            <p className="contactfaqsec-answer">
-                                                {item.answer}
-                                            </p>
+                                            <p className="contactfaqsec-answer">{item.answer}</p>
                                         </div>
-                                    </div>
+                                    </GlassCard>
                                 ))}
                             </div>
                         </div>
