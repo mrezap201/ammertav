@@ -24,7 +24,7 @@
   position: relative;
   overflow: hidden;
 
-  padding-block: var(--section-spacing);
+  padding-block: 80px;
   background-color: #040414;
   background-image: url("../../../../assets/ourclientBG.png");
   background-position: center;
@@ -282,5 +282,8 @@
 @media (min-width: 1440px) {
   .client-showcase-slider {
     grid-template-columns: repeat(5, 1fr);
+  }
+  .client-showcase-section{
+    min-height: 90vh;
   }
 }
